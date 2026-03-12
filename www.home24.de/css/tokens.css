@@ -1,0 +1,53 @@
+/**
+ * SystemMiner Design Tokens
+ * Extracted from: https://www.home24.de/
+ * Generated: 2026-03-12T18:00:27.986Z
+ * 
+ * Usage: Import this file in your index.css
+ * All tokens use --sm- prefix for namespacing
+ */
+
+:root {
+  /* ======================== */
+  /* Colors                   */
+  /* ======================== */
+  --sm-color-brand-accent: #2b94b5; /* 20x */
+  --sm-color-brand-textprimary: #2f3133; /* 60x */
+  --sm-color-brand-background: #ffffff; /* 60x */
+  --sm-color-brand-link: #ab331a; /* 10x */
+  --sm-color-brand-primary: #387f93; /* 20x */
+  --sm-color-2c3638: #2c3638; /* 12x */
+  --sm-color-124: #124; /* 6x */
+  --sm-color-128: #128; /* 6x */
+  --sm-color-rgb-193-193-193: rgb(193,193,193); /* 6x */
+  --sm-color-000000: #000000; /* 5x */
+  --sm-color-fffe93: #fffe93; /* 4x */
+  --sm-color-434343: #434343; /* 3x */
+
+  /* ======================== */
+  /* Typography               */
+  /* ======================== */
+  --sm-font-family-1: Proxima Nova; /* 180x */
+  --sm-font-heading-2: 18px; /* 80x */
+  --sm-font-heading-3: 20px; /* 50x */
+  --sm-font-body-4: 16px; /* 40x */
+  --sm-font-heading-5: 32px; /* 10x */
+
+  /* ======================== */
+  /* Spacing                  */
+  /* ======================== */
+  --sm-spacing-xs: 4px; /* 60x */
+  --sm-spacing-xs-1: 0; /* 30x */
+  --sm-spacing-xs-2: 0px; /* 18x */
+  --sm-spacing-xs-3: -1px; /* 12x */
+  --sm-spacing-md: 10px 25px; /* 6x */
+
+  /* ======================== */
+  /* Effects                  */
+  /* ======================== */
+  --sm-radius-1: 4px; /* 60x */
+  --sm-radius-2: 3px; /* 30x */
+  --sm-radius-3: 2px; /* 6x */
+  --sm-shadow-4: gray 0px 0px 5px; /* 6x */
+
+}
